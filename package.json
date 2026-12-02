@@ -1,0 +1,24 @@
+{
+  "name": "greetflix",
+  "version": "1.0.0",
+  "description": "Greeting Card Maker with Custom Share",
+  "main": "index.html",
+  "scripts": {
+    "build": "echo 'Static HTML site - no build step required'",
+    "test": "echo 'No tests specified'"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/abhineetpandey836-max/Greetflix.git"
+  },
+  "keywords": [
+    "greeting-cards",
+    "festivals",
+    "india"
+  ],
+  "author": "Team Spellcaster",
+  "license": "MIT",
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
+  }
+}
